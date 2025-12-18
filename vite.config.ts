@@ -7,7 +7,7 @@ import { componentTagger } from "lovable-tagger";
 export default defineConfig(({ mode }) => ({
   // For GitHub Pages: Set base to your repo name (e.g., '/your-repo-name/')
   // For root deployment, use '/'
-  base: "/",
+  base: "/tex/",
   server: {
     host: true,
     port: 3000,
